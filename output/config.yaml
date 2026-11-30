@@ -4,44 +4,34 @@ log-level: info
 mixed-port: 7890
 mode: Rule
 proxies:
-- name: 195.181.40.34:8080
-  port: 8080
-  server: 195.181.40.34
-  type: http
+- name: 188.136.197.31:10818
+  port: 10818
+  server: 188.136.197.31
+  type: socks5
   udp: true
-- name: 31.14.113.245:3129
+- name: 5.200.72.61:3129
   port: 3129
-  server: 31.14.113.245
+  server: 5.200.72.61
   type: http
   udp: true
-- name: 5.200.72.58:3129
-  port: 3129
-  server: 5.200.72.58
+- name: 80.191.46.62:1090
+  port: 1090
+  server: 80.191.46.62
   type: http
   udp: true
-- name: 31.14.124.45:8080
+- name: 46.209.207.147:8080
   port: 8080
-  server: 31.14.124.45
+  server: 46.209.207.147
   type: http
   udp: true
-- name: 94.183.6.226:9090
-  port: 9090
-  server: 94.183.6.226
+- name: 5.198.179.172:10810
+  port: 10810
+  server: 5.198.179.172
   type: http
   udp: true
-- name: 85.133.162.34:8080
+- name: 79.175.133.48:8080
   port: 8080
-  server: 85.133.162.34
-  type: http
-  udp: true
-- name: 46.209.15.187:8080
-  port: 8080
-  server: 46.209.15.187
-  type: http
-  udp: true
-- name: 109.122.240.157:8118 (217ms)
-  port: 8118
-  server: 109.122.240.157
+  server: 79.175.133.48
   type: http
   udp: true
 - name: 80.191.46.61:1099
@@ -49,14 +39,39 @@ proxies:
   server: 80.191.46.61
   type: http
   udp: true
-- name: 80.191.46.62:1099 (2267ms)
-  port: 1099
-  server: 80.191.46.62
+- name: 78.38.67.95:4153
+  port: 4153
+  server: 78.38.67.95
   type: http
   udp: true
-- name: 5.144.133.195:9050 (217ms)
-  port: 9050
-  server: 5.144.133.195
+- name: 185.109.244.69:8080
+  port: 8080
+  server: 185.109.244.69
+  type: socks5
+  udp: true
+- name: 81.90.158.110:3128
+  port: 3128
+  server: 81.90.158.110
+  type: socks5
+  udp: true
+- name: 94.183.150.152:1080 (240ms)
+  port: 1080
+  server: 94.183.150.152
+  type: socks5
+  udp: true
+- name: 185.155.15.199:8080
+  port: 8080
+  server: 185.155.15.199
+  type: socks5
+  udp: true
+- name: 46.209.207.151:8080
+  port: 8080
+  server: 46.209.207.151
+  type: socks5
+  udp: true
+- name: 46.209.207.149:8080
+  port: 8080
+  server: 46.209.207.149
   type: socks5
   udp: true
 - name: 87.107.68.231:1081
@@ -64,14 +79,9 @@ proxies:
   server: 87.107.68.231
   type: socks5
   udp: true
-- name: 37.32.26.209:10808
+- name: 84.241.25.131:10808
   port: 10808
-  server: 37.32.26.209
-  type: socks5
-  udp: true
-- name: 46.38.138.184:1080 (221ms)
-  port: 1080
-  server: 46.38.138.184
+  server: 84.241.25.131
   type: socks5
   udp: true
 - name: 37.32.43.137:1080
@@ -79,26 +89,30 @@ proxies:
   server: 37.32.43.137
   type: socks5
   udp: true
-- name: 62.60.210.173:1080 (224ms)
-  port: 1080
-  server: 62.60.210.173
-  type: socks5
-  udp: true
-- name: 195.158.230.124:10803
-  port: 10803
-  server: 195.158.230.124
-  type: socks5
-  udp: true
-- name: 188.213.196.103:10808
+- name: 91.92.129.8:10808
   port: 10808
-  server: 188.213.196.103
+  server: 91.92.129.8
   type: socks5
   udp: true
-- name: 2.184.51.130:10800
-  port: 10800
-  server: 2.184.51.130
+- name: 81.29.249.82:5071
+  port: 5071
+  server: 81.29.249.82
   type: socks5
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 118ejob.ir:80 (1183ms)
+  network: ws
+  port: 80
+  server: 118ejob.ir
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 47d0805b-6b81-49f1-9813-776032d2c076
+  ws-opts:
+    headers:
+      Host: at1-vmess.sshmax.xyz
+    path: /vmess
 - alterId: 0
   cipher: auto
   name: 185.24.255.24:80
@@ -123,33 +137,31 @@ proxy-groups:
   type: select
 - name: IR-ALL
   proxies:
-  - 109.122.240.157:8118 (217ms)
-  - 80.191.46.62:1099 (2267ms)
-  - 5.144.133.195:9050 (217ms)
-  - 46.38.138.184:1080 (221ms)
-  - 62.60.210.173:1080 (224ms)
+  - 94.183.150.152:1080 (240ms)
+  - 118ejob.ir:80 (1183ms)
   type: select
 - name: IR-ALL-RAW
   proxies: &id001
-  - 195.181.40.34:8080
-  - 31.14.113.245:3129
-  - 5.200.72.58:3129
-  - 31.14.124.45:8080
-  - 94.183.6.226:9090
-  - 85.133.162.34:8080
-  - 46.209.15.187:8080
-  - 109.122.240.157:8118 (217ms)
+  - 188.136.197.31:10818
+  - 5.200.72.61:3129
+  - 80.191.46.62:1090
+  - 46.209.207.147:8080
+  - 5.198.179.172:10810
+  - 79.175.133.48:8080
   - 80.191.46.61:1099
-  - 80.191.46.62:1099 (2267ms)
-  - 5.144.133.195:9050 (217ms)
+  - 78.38.67.95:4153
+  - 185.109.244.69:8080
+  - 81.90.158.110:3128
+  - 94.183.150.152:1080 (240ms)
+  - 185.155.15.199:8080
+  - 46.209.207.151:8080
+  - 46.209.207.149:8080
   - 87.107.68.231:1081
-  - 37.32.26.209:10808
-  - 46.38.138.184:1080 (221ms)
+  - 84.241.25.131:10808
   - 37.32.43.137:1080
-  - 62.60.210.173:1080 (224ms)
-  - 195.158.230.124:10803
-  - 188.213.196.103:10808
-  - 2.184.51.130:10800
+  - 91.92.129.8:10808
+  - 81.29.249.82:5071
+  - 118ejob.ir:80 (1183ms)
   - 185.24.255.24:80
   type: select
 - interval: 600
