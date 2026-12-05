@@ -4,49 +4,14 @@ log-level: info
 mixed-port: 7890
 mode: Rule
 proxies:
-- name: 5.144.133.195:9050 (277ms)
-  port: 9050
-  server: 5.144.133.195
-  type: socks5
-  udp: true
-- name: 93.118.123.196:1081
-  port: 1081
-  server: 93.118.123.196
-  type: socks5
-  udp: true
-- name: 5.200.72.61:3129
-  port: 3129
-  server: 5.200.72.61
-  type: http
-  udp: true
-- name: 158.58.187.50:3129
-  port: 3129
-  server: 158.58.187.50
-  type: http
-  udp: true
 - name: 80.191.46.62:1090
   port: 1090
   server: 80.191.46.62
   type: http
   udp: true
-- name: 188.136.208.253:8080
+- name: 158.58.187.50:8080 (245ms)
   port: 8080
-  server: 188.136.208.253
-  type: http
-  udp: true
-- name: 2.179.95.57:8080
-  port: 8080
-  server: 2.179.95.57
-  type: http
-  udp: true
-- name: 5.63.9.218:10818
-  port: 10818
-  server: 5.63.9.218
-  type: http
-  udp: true
-- name: 31.14.124.45:8080
-  port: 8080
-  server: 31.14.124.45
+  server: 158.58.187.50
   type: http
   udp: true
 - name: 46.100.44.35:1086
@@ -54,9 +19,54 @@ proxies:
   server: 46.100.44.35
   type: http
   udp: true
-- name: 89.44.241.98:1080
+- name: 78.157.46.76:8090
+  port: 8090
+  server: 78.157.46.76
+  type: socks5
+  udp: true
+- name: 94.183.6.226:9090 (3338ms)
+  port: 9090
+  server: 94.183.6.226
+  type: socks5
+  udp: true
+- name: 185.10.75.81:8888
+  port: 8888
+  server: 185.10.75.81
+  type: socks5
+  udp: true
+- name: 213.207.198.254:8080
+  port: 8080
+  server: 213.207.198.254
+  type: socks5
+  udp: true
+- name: 5.144.133.195:9050 (215ms)
+  port: 9050
+  server: 5.144.133.195
+  type: socks5
+  udp: true
+- name: 94.183.150.152:1080 (218ms)
   port: 1080
-  server: 89.44.241.98
+  server: 94.183.150.152
+  type: socks5
+  udp: true
+- name: 2.179.71.54:1080 (1288ms)
+  port: 1080
+  server: 2.179.71.54
+  type: socks5
+  udp: true
+- name: 93.118.123.196:1080
+  port: 1080
+  server: 93.118.123.196
+  type: socks5
+  udp: true
+- name: 84.241.25.131:10808
+  port: 10808
+  server: 84.241.25.131
+  type: socks5
+  udp: true
+- name: 37.32.43.137:1080
+  port: 1080
+  server: 37.32.43.137
   type: socks5
   udp: true
 - name: 91.92.129.8:10808
@@ -64,7 +74,7 @@ proxies:
   server: 91.92.129.8
   type: socks5
   udp: true
-- name: 62.60.210.173:1080 (260ms)
+- name: 62.60.210.173:1080 (211ms)
   port: 1080
   server: 62.60.210.173
   type: socks5
@@ -81,7 +91,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: b2n.ir:443 (376ms)
+  name: b2n.ir:443 (816ms)
   network: ws
   port: 443
   server: b2n.ir
@@ -95,25 +105,18 @@ proxies:
     path: /wss51068
 - alterId: 0
   cipher: auto
-  name: b2n.ir:443 (30ms)
+  name: 185.24.255.24:80
   network: ws
-  port: 443
-  server: b2n.ir
-  tls: true
+  port: 80
+  server: 185.24.255.24
+  tls: false
   type: vmess
   udp: true
-  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
+  uuid: 80abb903-24e0-4dbd-9c2f-a57e9a267555
   ws-opts:
     headers:
-      Host: b2n.ir
-    path: /wss51068
-- cipher: xchacha20-ietf-poly1305
-  name: dlc.deltapc.digital:12947 (296ms)
-  password: npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=
-  port: 12947
-  server: dlc.deltapc.digital
-  type: ss
-  udp: true
+      Host: ''
+    path: /ws
 proxy-groups:
 - name: MAIN
   proxies:
@@ -124,32 +127,35 @@ proxy-groups:
   type: select
 - name: IR-ALL
   proxies:
-  - 5.144.133.195:9050 (277ms)
-  - 62.60.210.173:1080 (260ms)
-  - b2n.ir:443 (376ms)
-  - b2n.ir:443 (30ms)
-  - dlc.deltapc.digital:12947 (296ms)
+  - 158.58.187.50:8080 (245ms)
+  - 94.183.6.226:9090 (3338ms)
+  - 5.144.133.195:9050 (215ms)
+  - 94.183.150.152:1080 (218ms)
+  - 2.179.71.54:1080 (1288ms)
+  - 62.60.210.173:1080 (211ms)
+  - b2n.ir:443 (816ms)
   type: select
 - name: IR-ALL-RAW
   proxies: &id001
-  - 5.144.133.195:9050 (277ms)
-  - 93.118.123.196:1081
-  - 5.200.72.61:3129
-  - 158.58.187.50:3129
   - 80.191.46.62:1090
-  - 188.136.208.253:8080
-  - 2.179.95.57:8080
-  - 5.63.9.218:10818
-  - 31.14.124.45:8080
+  - 158.58.187.50:8080 (245ms)
   - 46.100.44.35:1086
-  - 89.44.241.98:1080
+  - 78.157.46.76:8090
+  - 94.183.6.226:9090 (3338ms)
+  - 185.10.75.81:8888
+  - 213.207.198.254:8080
+  - 5.144.133.195:9050 (215ms)
+  - 94.183.150.152:1080 (218ms)
+  - 2.179.71.54:1080 (1288ms)
+  - 93.118.123.196:1080
+  - 84.241.25.131:10808
+  - 37.32.43.137:1080
   - 91.92.129.8:10808
-  - 62.60.210.173:1080 (260ms)
+  - 62.60.210.173:1080 (211ms)
   - 195.158.230.124:10803
   - 2.184.51.130:10800
-  - b2n.ir:443 (376ms)
-  - b2n.ir:443 (30ms)
-  - dlc.deltapc.digital:12947 (296ms)
+  - b2n.ir:443 (816ms)
+  - 185.24.255.24:80
   type: select
 - interval: 600
   name: IR-AUTO
