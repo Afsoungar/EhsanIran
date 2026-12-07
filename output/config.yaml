@@ -4,54 +4,14 @@ log-level: info
 mixed-port: 7890
 mode: Rule
 proxies:
+- name: 93.118.123.196:1081
+  port: 1081
+  server: 93.118.123.196
+  type: socks5
+  udp: true
 - name: 158.58.187.50:3129
   port: 3129
   server: 158.58.187.50
-  type: http
-  udp: true
-- name: 46.209.15.187:8080
-  port: 8080
-  server: 46.209.15.187
-  type: http
-  udp: true
-- name: 80.191.46.62:1090
-  port: 1090
-  server: 80.191.46.62
-  type: http
-  udp: true
-- name: 81.90.144.170:9000
-  port: 9000
-  server: 81.90.144.170
-  type: http
-  udp: true
-- name: 31.14.124.45:8080 (5338ms)
-  port: 8080
-  server: 31.14.124.45
-  type: http
-  udp: true
-- name: 188.136.208.253:8080 (2296ms)
-  port: 8080
-  server: 188.136.208.253
-  type: http
-  udp: true
-- name: 195.181.40.34:8080
-  port: 8080
-  server: 195.181.40.34
-  type: http
-  udp: true
-- name: 80.191.46.61:1090
-  port: 1090
-  server: 80.191.46.61
-  type: http
-  udp: true
-- name: 5.200.72.61:3129
-  port: 3129
-  server: 5.200.72.61
-  type: http
-  udp: true
-- name: 78.157.46.76:8090
-  port: 8090
-  server: 78.157.46.76
   type: http
   udp: true
 - name: 5.63.9.218:10818
@@ -59,14 +19,29 @@ proxies:
   server: 5.63.9.218
   type: http
   udp: true
-- name: 5.202.191.225:8080 (5322ms)
+- name: 81.12.89.73:8080 (172ms)
   port: 8080
-  server: 5.202.191.225
-  type: socks5
+  server: 81.12.89.73
+  type: http
   udp: true
-- name: 87.107.54.155:10808
+- name: 80.191.46.62:1099 (1208ms)
+  port: 1099
+  server: 80.191.46.62
+  type: http
+  udp: true
+- name: 46.100.44.35:1086
+  port: 1086
+  server: 46.100.44.35
+  type: http
+  udp: true
+- name: 80.191.46.61:1099 (2231ms)
+  port: 1099
+  server: 80.191.46.61
+  type: http
+  udp: true
+- name: 37.32.26.209:10808
   port: 10808
-  server: 87.107.54.155
+  server: 37.32.26.209
   type: socks5
   udp: true
 - name: 46.38.138.184:1080
@@ -74,34 +49,9 @@ proxies:
   server: 46.38.138.184
   type: socks5
   udp: true
-- name: 81.31.228.10:1090
-  port: 1090
-  server: 81.31.228.10
-  type: socks5
-  udp: true
-- name: 80.191.243.212:1080
-  port: 1080
-  server: 80.191.243.212
-  type: socks5
-  udp: true
-- name: 5.144.133.195:9050
-  port: 9050
-  server: 5.144.133.195
-  type: socks5
-  udp: true
-- name: 94.183.150.152:1080 (228ms)
-  port: 1080
-  server: 94.183.150.152
-  type: socks5
-  udp: true
-- name: 37.32.26.209:10808
+- name: 91.92.129.8:10808
   port: 10808
-  server: 37.32.26.209
-  type: socks5
-  udp: true
-- name: 80.210.50.126:9999
-  port: 9999
-  server: 80.210.50.126
+  server: 91.92.129.8
   type: socks5
   udp: true
 - name: 195.146.33.226:10808
@@ -109,25 +59,21 @@ proxies:
   server: 195.146.33.226
   type: socks5
   udp: true
-- name: 2.184.51.130:10800
-  port: 10800
-  server: 2.184.51.130
+- name: 62.60.210.173:1080 (169ms)
+  port: 1080
+  server: 62.60.210.173
   type: socks5
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 94.101.181.171:80
-  network: ws
-  port: 80
-  server: 94.101.181.171
-  tls: false
-  type: vmess
+- name: 195.158.230.124:10803
+  port: 10803
+  server: 195.158.230.124
+  type: socks5
   udp: true
-  uuid: 0d49958b-5d9a-4755-9353-f3c4567195f7
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ray
+- name: 188.213.196.103:10808
+  port: 10808
+  server: 188.213.196.103
+  type: socks5
+  udp: true
 - alterId: 0
   cipher: auto
   name: 94.101.181.171:80
@@ -144,7 +90,21 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: b2n.ir:443 (1006ms)
+  name: 37.32.23.122:443
+  network: ws
+  port: 443
+  server: 37.32.23.122
+  tls: false
+  type: vmess
+  udp: true
+  uuid: d12bc882-43c7-415e-87c5-2a7fdc8371c0
+  ws-opts:
+    headers:
+      Host: ''
+    path: /websocket/
+- alterId: 0
+  cipher: auto
+  name: b2n.ir:443 (332ms)
   network: ws
   port: 443
   server: b2n.ir
@@ -156,6 +116,20 @@ proxies:
     headers:
       Host: b2n.ir
     path: /wss51068
+- alterId: 0
+  cipher: auto
+  name: 185.143.234.120:80 (92ms)
+  network: ws
+  port: 80
+  server: 185.143.234.120
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  ws-opts:
+    headers:
+      Host: koochehpas.com
+    path: /graphql
 - alterId: 0
   cipher: auto
   name: 185.24.255.24:80
@@ -170,6 +144,13 @@ proxies:
     headers:
       Host: ''
     path: /ws
+- cipher: chacha20-ietf-poly1305
+  name: 5.202.8.245:1202
+  password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
+  port: 1202
+  server: 5.202.8.245
+  type: ss
+  udp: true
 proxy-groups:
 - name: MAIN
   proxies:
@@ -180,40 +161,35 @@ proxy-groups:
   type: select
 - name: IR-ALL
   proxies:
-  - 31.14.124.45:8080 (5338ms)
-  - 188.136.208.253:8080 (2296ms)
-  - 5.202.191.225:8080 (5322ms)
-  - 94.183.150.152:1080 (228ms)
-  - b2n.ir:443 (1006ms)
+  - 81.12.89.73:8080 (172ms)
+  - 80.191.46.62:1099 (1208ms)
+  - 80.191.46.61:1099 (2231ms)
+  - 62.60.210.173:1080 (169ms)
+  - b2n.ir:443 (332ms)
+  - 185.143.234.120:80 (92ms)
   type: select
 - name: IR-ALL-RAW
   proxies: &id001
+  - 93.118.123.196:1081
   - 158.58.187.50:3129
-  - 46.209.15.187:8080
-  - 80.191.46.62:1090
-  - 81.90.144.170:9000
-  - 31.14.124.45:8080 (5338ms)
-  - 188.136.208.253:8080 (2296ms)
-  - 195.181.40.34:8080
-  - 80.191.46.61:1090
-  - 5.200.72.61:3129
-  - 78.157.46.76:8090
   - 5.63.9.218:10818
-  - 5.202.191.225:8080 (5322ms)
-  - 87.107.54.155:10808
-  - 46.38.138.184:1080
-  - 81.31.228.10:1090
-  - 80.191.243.212:1080
-  - 5.144.133.195:9050
-  - 94.183.150.152:1080 (228ms)
+  - 81.12.89.73:8080 (172ms)
+  - 80.191.46.62:1099 (1208ms)
+  - 46.100.44.35:1086
+  - 80.191.46.61:1099 (2231ms)
   - 37.32.26.209:10808
-  - 80.210.50.126:9999
+  - 46.38.138.184:1080
+  - 91.92.129.8:10808
   - 195.146.33.226:10808
-  - 2.184.51.130:10800
+  - 62.60.210.173:1080 (169ms)
+  - 195.158.230.124:10803
+  - 188.213.196.103:10808
   - 94.101.181.171:80
-  - 94.101.181.171:80
-  - b2n.ir:443 (1006ms)
+  - 37.32.23.122:443
+  - b2n.ir:443 (332ms)
+  - 185.143.234.120:80 (92ms)
   - 185.24.255.24:80
+  - 5.202.8.245:1202
   type: select
 - interval: 600
   name: IR-AUTO
