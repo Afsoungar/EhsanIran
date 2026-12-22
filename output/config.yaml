@@ -4,49 +4,24 @@ log-level: info
 mixed-port: 7890
 mode: Rule
 proxies:
-- name: 46.167.152.163:1081
+- name: 5.200.77.186:1081
   port: 1081
-  server: 46.167.152.163
+  server: 5.200.77.186
   type: socks5
   udp: true
-- name: 81.12.89.73:8080
-  port: 8080
-  server: 81.12.89.73
-  type: http
-  udp: true
-- name: 86.104.84.62:8080 (2216ms)
-  port: 8080
-  server: 86.104.84.62
-  type: http
-  udp: true
-- name: 85.9.87.26:8080
-  port: 8080
-  server: 85.9.87.26
-  type: http
-  udp: true
-- name: 84.241.3.63:8080
-  port: 8080
-  server: 84.241.3.63
-  type: http
-  udp: true
-- name: 188.136.208.253:8080
-  port: 8080
-  server: 188.136.208.253
-  type: http
-  udp: true
-- name: 81.90.144.170:9000
-  port: 9000
-  server: 81.90.144.170
-  type: http
-  udp: true
-- name: 94.183.150.152:1081
+- name: 85.185.48.55:1081
   port: 1081
-  server: 94.183.150.152
+  server: 85.185.48.55
+  type: socks5
+  udp: true
+- name: 5.200.72.62:3129
+  port: 3129
+  server: 5.200.72.62
   type: http
   udp: true
-- name: 84.241.2.96:1081
-  port: 1081
-  server: 84.241.2.96
+- name: 79.127.30.251:8080
+  port: 8080
+  server: 79.127.30.251
   type: http
   udp: true
 - name: 46.167.149.108:1081
@@ -54,9 +29,19 @@ proxies:
   server: 46.167.149.108
   type: http
   udp: true
-- name: 5.202.191.225:8080
+- name: 78.38.67.211:3636 (2247ms)
+  port: 3636
+  server: 78.38.67.211
+  type: http
+  udp: true
+- name: 46.167.154.198:1081
+  port: 1081
+  server: 46.167.154.198
+  type: http
+  udp: true
+- name: 46.209.207.151:8080
   port: 8080
-  server: 5.202.191.225
+  server: 46.209.207.151
   type: socks5
   udp: true
 - name: 5.198.179.172:10800
@@ -64,49 +49,44 @@ proxies:
   server: 5.198.179.172
   type: socks5
   udp: true
-- name: 93.118.165.134:1080
-  port: 1080
-  server: 93.118.165.134
-  type: socks5
-  udp: true
-- name: 81.90.158.110:3128
-  port: 3128
-  server: 81.90.158.110
-  type: socks5
-  udp: true
-- name: 178.252.134.190:3128
-  port: 3128
-  server: 178.252.134.190
-  type: socks5
-  udp: true
-- name: 185.118.153.110:8080
+- name: 85.9.87.26:8080
   port: 8080
-  server: 185.118.153.110
+  server: 85.9.87.26
   type: socks5
   udp: true
-- name: 93.118.127.155:1080
+- name: 188.136.154.199:7060
+  port: 7060
+  server: 188.136.154.199
+  type: socks5
+  udp: true
+- name: 46.209.207.148:8080
+  port: 8080
+  server: 46.209.207.148
+  type: socks5
+  udp: true
+- name: 87.107.74.39:1028
+  port: 1028
+  server: 87.107.74.39
+  type: socks5
+  udp: true
+- name: 94.183.150.152:1080 (174ms)
   port: 1080
-  server: 93.118.127.155
+  server: 94.183.150.152
   type: socks5
   udp: true
-- name: 84.241.16.13:1080 (1174ms)
+- name: 84.241.16.13:1080
   port: 1080
   server: 84.241.16.13
   type: socks5
   udp: true
-- name: 2.179.71.54:1080
+- name: 93.118.165.134:1080 (170ms)
   port: 1080
-  server: 2.179.71.54
+  server: 93.118.165.134
   type: socks5
   udp: true
-- name: 93.118.123.196:1080 (2255ms)
+- name: 93.118.116.54:1080 (172ms)
   port: 1080
-  server: 93.118.123.196
-  type: socks5
-  udp: true
-- name: 45.135.241.234:1081
-  port: 1081
-  server: 45.135.241.234
+  server: 93.118.116.54
   type: socks5
   udp: true
 - name: 87.107.68.231:1081
@@ -114,9 +94,9 @@ proxies:
   server: 87.107.68.231
   type: socks5
   udp: true
-- name: 37.32.26.209:10808
-  port: 10808
-  server: 37.32.26.209
+- name: 80.210.50.126:9999
+  port: 9999
+  server: 80.210.50.126
   type: socks5
   udp: true
 - name: 84.241.25.131:10808
@@ -134,38 +114,75 @@ proxies:
   server: 195.146.33.226
   type: socks5
   udp: true
-- name: 62.60.210.173:1080 (162ms)
+- name: 62.60.210.173:1080 (167ms)
   port: 1080
   server: 62.60.210.173
   type: socks5
   udp: true
-- name: 81.29.249.82:5071
-  port: 5071
-  server: 81.29.249.82
-  type: socks5
-  udp: true
-- name: 195.158.230.124:10803
-  port: 10803
-  server: 195.158.230.124
+- name: 2.184.51.130:10800
+  port: 10800
+  server: 2.184.51.130
   type: socks5
   udp: true
 - alterId: 0
   cipher: auto
-  name: 37.32.23.122:443
+  name: 185.143.234.120:80 (90ms)
   network: ws
-  port: 443
-  server: 37.32.23.122
+  port: 80
+  server: 185.143.234.120
   tls: false
   type: vmess
   udp: true
-  uuid: d12bc882-43c7-415e-87c5-2a7fdc8371c0
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  ws-opts:
+    headers:
+      Host: koochehpas.com
+    path: /graphql
+- alterId: 0
+  cipher: auto
+  name: cdn.shop.mygharehshop.ir:16460 (371ms)
+  network: ws
+  port: 16460
+  server: cdn.shop.mygharehshop.ir
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 94aee461-1980-42c2-bfa9-c54147380ca9
+  ws-opts:
+    headers:
+      Host: cdn.shop.mygharehshop.ir
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 185.24.255.24:80
+  network: ws
+  port: 80
+  server: 185.24.255.24
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 80abb903-24e0-4dbd-9c2f-a57e9a267555
   ws-opts:
     headers:
       Host: ''
-    path: /websocket/
+    path: /ws
 - alterId: 0
   cipher: auto
-  name: b2n.ir:443 (451ms)
+  name: 185.143.233.114:80 (90ms)
+  network: ws
+  port: 80
+  server: 185.143.233.114
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cf7f2d7c-d4f8-469a-bfd5-97484bb98d2c
+  ws-opts:
+    headers:
+      Host: 214.zirogame-79.site
+    path: /
+- alterId: 0
+  cipher: auto
+  name: b2n.ir:443 (511ms)
   network: ws
   port: 443
   server: b2n.ir
@@ -187,45 +204,47 @@ proxy-groups:
   type: select
 - name: IR-ALL
   proxies:
-  - 86.104.84.62:8080 (2216ms)
-  - 84.241.16.13:1080 (1174ms)
-  - 93.118.123.196:1080 (2255ms)
-  - 62.60.210.173:1080 (162ms)
-  - b2n.ir:443 (451ms)
+  - 78.38.67.211:3636 (2247ms)
+  - 94.183.150.152:1080 (174ms)
+  - 93.118.165.134:1080 (170ms)
+  - 93.118.116.54:1080 (172ms)
+  - 62.60.210.173:1080 (167ms)
+  - 185.143.234.120:80 (90ms)
+  - cdn.shop.mygharehshop.ir:16460 (371ms)
+  - 185.143.233.114:80 (90ms)
+  - b2n.ir:443 (511ms)
   type: select
 - name: IR-ALL-RAW
   proxies: &id001
-  - 46.167.152.163:1081
-  - 81.12.89.73:8080
-  - 86.104.84.62:8080 (2216ms)
-  - 85.9.87.26:8080
-  - 84.241.3.63:8080
-  - 188.136.208.253:8080
-  - 81.90.144.170:9000
-  - 94.183.150.152:1081
-  - 84.241.2.96:1081
+  - 5.200.77.186:1081
+  - 85.185.48.55:1081
+  - 5.200.72.62:3129
+  - 79.127.30.251:8080
   - 46.167.149.108:1081
-  - 5.202.191.225:8080
+  - 78.38.67.211:3636 (2247ms)
+  - 46.167.154.198:1081
+  - 46.209.207.151:8080
   - 5.198.179.172:10800
-  - 93.118.165.134:1080
-  - 81.90.158.110:3128
-  - 178.252.134.190:3128
-  - 185.118.153.110:8080
-  - 93.118.127.155:1080
-  - 84.241.16.13:1080 (1174ms)
-  - 2.179.71.54:1080
-  - 93.118.123.196:1080 (2255ms)
-  - 45.135.241.234:1081
+  - 85.9.87.26:8080
+  - 188.136.154.199:7060
+  - 46.209.207.148:8080
+  - 87.107.74.39:1028
+  - 94.183.150.152:1080 (174ms)
+  - 84.241.16.13:1080
+  - 93.118.165.134:1080 (170ms)
+  - 93.118.116.54:1080 (172ms)
   - 87.107.68.231:1081
-  - 37.32.26.209:10808
+  - 80.210.50.126:9999
   - 84.241.25.131:10808
   - 37.32.43.137:1080
   - 195.146.33.226:10808
-  - 62.60.210.173:1080 (162ms)
-  - 81.29.249.82:5071
-  - 195.158.230.124:10803
-  - 37.32.23.122:443
-  - b2n.ir:443 (451ms)
+  - 62.60.210.173:1080 (167ms)
+  - 2.184.51.130:10800
+  - 185.143.234.120:80 (90ms)
+  - cdn.shop.mygharehshop.ir:16460 (371ms)
+  - 185.24.255.24:80
+  - 185.143.233.114:80 (90ms)
+  - b2n.ir:443 (511ms)
   type: select
 - interval: 600
   name: IR-AUTO
