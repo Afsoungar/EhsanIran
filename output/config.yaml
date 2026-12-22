@@ -4,143 +4,84 @@ log-level: info
 mixed-port: 7890
 mode: Rule
 proxies:
-- name: 5.200.77.186:1081
+- name: 46.167.152.163:1081
   port: 1081
-  server: 5.200.77.186
+  server: 46.167.152.163
   type: socks5
   udp: true
-- name: 85.185.48.55:1081
-  port: 1081
-  server: 85.185.48.55
+- name: 5.144.133.195:9050 (195ms)
+  port: 9050
+  server: 5.144.133.195
   type: socks5
   udp: true
-- name: 5.200.72.62:3129
+- name: 5.200.72.61:3129
   port: 3129
-  server: 5.200.72.62
+  server: 5.200.72.61
   type: http
   udp: true
-- name: 79.127.30.251:8080
+- name: 94.183.51.134:8080 (224ms)
   port: 8080
-  server: 79.127.30.251
+  server: 94.183.51.134
   type: http
   udp: true
-- name: 46.167.149.108:1081
-  port: 1081
-  server: 46.167.149.108
-  type: http
-  udp: true
-- name: 78.38.67.211:3636 (2247ms)
-  port: 3636
-  server: 78.38.67.211
-  type: http
-  udp: true
-- name: 46.167.154.198:1081
-  port: 1081
-  server: 46.167.154.198
-  type: http
-  udp: true
-- name: 46.209.207.151:8080
+- name: 178.252.171.226:8080
   port: 8080
-  server: 46.209.207.151
-  type: socks5
+  server: 178.252.171.226
+  type: http
   udp: true
-- name: 5.198.179.172:10800
-  port: 10800
-  server: 5.198.179.172
-  type: socks5
-  udp: true
-- name: 85.9.87.26:8080
+- name: 31.14.124.45:8080
   port: 8080
-  server: 85.9.87.26
-  type: socks5
+  server: 31.14.124.45
+  type: http
   udp: true
-- name: 188.136.154.199:7060
-  port: 7060
-  server: 188.136.154.199
-  type: socks5
-  udp: true
-- name: 46.209.207.148:8080
+- name: 188.136.208.253:8080
   port: 8080
-  server: 46.209.207.148
-  type: socks5
+  server: 188.136.208.253
+  type: http
   udp: true
-- name: 87.107.74.39:1028
-  port: 1028
-  server: 87.107.74.39
-  type: socks5
+- name: 94.183.6.226:9090
+  port: 9090
+  server: 94.183.6.226
+  type: http
   udp: true
-- name: 94.183.150.152:1080 (174ms)
+- name: 46.100.44.35:1086 (194ms)
+  port: 1086
+  server: 46.100.44.35
+  type: http
+  udp: true
+- name: 81.12.89.73:4153
+  port: 4153
+  server: 81.12.89.73
+  type: http
+  udp: true
+- name: 94.183.150.152:1080 (206ms)
   port: 1080
   server: 94.183.150.152
   type: socks5
   udp: true
-- name: 84.241.16.13:1080
+- name: 2.179.71.54:1080
   port: 1080
-  server: 84.241.16.13
+  server: 2.179.71.54
   type: socks5
   udp: true
-- name: 93.118.165.134:1080 (170ms)
-  port: 1080
-  server: 93.118.165.134
-  type: socks5
-  udp: true
-- name: 93.118.116.54:1080 (172ms)
+- name: 93.118.116.54:1080 (198ms)
   port: 1080
   server: 93.118.116.54
   type: socks5
   udp: true
-- name: 87.107.68.231:1081
-  port: 1081
-  server: 87.107.68.231
-  type: socks5
-  udp: true
-- name: 80.210.50.126:9999
-  port: 9999
-  server: 80.210.50.126
-  type: socks5
-  udp: true
-- name: 84.241.25.131:10808
-  port: 10808
-  server: 84.241.25.131
-  type: socks5
-  udp: true
-- name: 37.32.43.137:1080
+- name: 46.38.138.184:1080
   port: 1080
-  server: 37.32.43.137
+  server: 46.38.138.184
   type: socks5
   udp: true
-- name: 195.146.33.226:10808
+- name: 188.213.196.103:10808
   port: 10808
-  server: 195.146.33.226
-  type: socks5
-  udp: true
-- name: 62.60.210.173:1080 (167ms)
-  port: 1080
-  server: 62.60.210.173
-  type: socks5
-  udp: true
-- name: 2.184.51.130:10800
-  port: 10800
-  server: 2.184.51.130
+  server: 188.213.196.103
   type: socks5
   udp: true
 - alterId: 0
   cipher: auto
-  name: 185.143.234.120:80 (90ms)
-  network: ws
-  port: 80
-  server: 185.143.234.120
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  ws-opts:
-    headers:
-      Host: koochehpas.com
-    path: /graphql
-- alterId: 0
-  cipher: auto
-  name: cdn.shop.mygharehshop.ir:16460 (371ms)
+  name: cdn.shop.mygharehshop.ir:16460 (400ms)
   network: ws
   port: 16460
   server: cdn.shop.mygharehshop.ir
@@ -154,35 +95,21 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 185.24.255.24:80
+  name: 118ejob.ir:80 (822ms)
   network: ws
   port: 80
-  server: 185.24.255.24
+  server: 118ejob.ir
   tls: false
   type: vmess
   udp: true
-  uuid: 80abb903-24e0-4dbd-9c2f-a57e9a267555
+  uuid: 47d0805b-6b81-49f1-9813-776032d2c076
   ws-opts:
     headers:
-      Host: ''
-    path: /ws
+      Host: at1-vmess.sshmax.xyz
+    path: /vmess
 - alterId: 0
   cipher: auto
-  name: 185.143.233.114:80 (90ms)
-  network: ws
-  port: 80
-  server: 185.143.233.114
-  tls: false
-  type: vmess
-  udp: true
-  uuid: cf7f2d7c-d4f8-469a-bfd5-97484bb98d2c
-  ws-opts:
-    headers:
-      Host: 214.zirogame-79.site
-    path: /
-- alterId: 0
-  cipher: auto
-  name: b2n.ir:443 (511ms)
+  name: b2n.ir:443 (441ms)
   network: ws
   port: 443
   server: b2n.ir
@@ -204,47 +131,35 @@ proxy-groups:
   type: select
 - name: IR-ALL
   proxies:
-  - 78.38.67.211:3636 (2247ms)
-  - 94.183.150.152:1080 (174ms)
-  - 93.118.165.134:1080 (170ms)
-  - 93.118.116.54:1080 (172ms)
-  - 62.60.210.173:1080 (167ms)
-  - 185.143.234.120:80 (90ms)
-  - cdn.shop.mygharehshop.ir:16460 (371ms)
-  - 185.143.233.114:80 (90ms)
-  - b2n.ir:443 (511ms)
+  - 5.144.133.195:9050 (195ms)
+  - 94.183.51.134:8080 (224ms)
+  - 46.100.44.35:1086 (194ms)
+  - 94.183.150.152:1080 (206ms)
+  - 93.118.116.54:1080 (198ms)
+  - cdn.shop.mygharehshop.ir:16460 (400ms)
+  - 118ejob.ir:80 (822ms)
+  - b2n.ir:443 (441ms)
   type: select
 - name: IR-ALL-RAW
   proxies: &id001
-  - 5.200.77.186:1081
-  - 85.185.48.55:1081
-  - 5.200.72.62:3129
-  - 79.127.30.251:8080
-  - 46.167.149.108:1081
-  - 78.38.67.211:3636 (2247ms)
-  - 46.167.154.198:1081
-  - 46.209.207.151:8080
-  - 5.198.179.172:10800
-  - 85.9.87.26:8080
-  - 188.136.154.199:7060
-  - 46.209.207.148:8080
-  - 87.107.74.39:1028
-  - 94.183.150.152:1080 (174ms)
-  - 84.241.16.13:1080
-  - 93.118.165.134:1080 (170ms)
-  - 93.118.116.54:1080 (172ms)
-  - 87.107.68.231:1081
-  - 80.210.50.126:9999
-  - 84.241.25.131:10808
-  - 37.32.43.137:1080
-  - 195.146.33.226:10808
-  - 62.60.210.173:1080 (167ms)
-  - 2.184.51.130:10800
-  - 185.143.234.120:80 (90ms)
-  - cdn.shop.mygharehshop.ir:16460 (371ms)
-  - 185.24.255.24:80
-  - 185.143.233.114:80 (90ms)
-  - b2n.ir:443 (511ms)
+  - 46.167.152.163:1081
+  - 5.144.133.195:9050 (195ms)
+  - 5.200.72.61:3129
+  - 94.183.51.134:8080 (224ms)
+  - 178.252.171.226:8080
+  - 31.14.124.45:8080
+  - 188.136.208.253:8080
+  - 94.183.6.226:9090
+  - 46.100.44.35:1086 (194ms)
+  - 81.12.89.73:4153
+  - 94.183.150.152:1080 (206ms)
+  - 2.179.71.54:1080
+  - 93.118.116.54:1080 (198ms)
+  - 46.38.138.184:1080
+  - 188.213.196.103:10808
+  - cdn.shop.mygharehshop.ir:16460 (400ms)
+  - 118ejob.ir:80 (822ms)
+  - b2n.ir:443 (441ms)
   type: select
 - interval: 600
   name: IR-AUTO
