@@ -4,94 +4,69 @@ log-level: info
 mixed-port: 7890
 mode: Rule
 proxies:
-- name: 94.183.150.152:1081
+- name: 84.241.16.13:1081
   port: 1081
-  server: 94.183.150.152
+  server: 84.241.16.13
   type: socks5
   udp: true
-- name: 5.200.77.186:1081
+- name: 80.210.34.184:1081
   port: 1081
-  server: 5.200.77.186
+  server: 80.210.34.184
   type: socks5
   udp: true
-- name: 46.209.15.187:8080 (5299ms)
+- name: 5.144.133.195:9050 (188ms)
+  port: 9050
+  server: 5.144.133.195
+  type: socks5
+  udp: true
+- name: 5.160.126.125:3129
+  port: 3129
+  server: 5.160.126.125
+  type: http
+  udp: true
+- name: 81.90.144.170:9000
+  port: 9000
+  server: 81.90.144.170
+  type: http
+  udp: true
+- name: 79.127.30.251:8080
   port: 8080
-  server: 46.209.15.187
+  server: 79.127.30.251
   type: http
   udp: true
-- name: 109.122.240.157:8118 (5288ms)
-  port: 8118
-  server: 109.122.240.157
+- name: 2.179.95.57:8080
+  port: 8080
+  server: 2.179.95.57
   type: http
   udp: true
-- name: 94.183.6.226:9090
+- name: 5.63.9.218:10818
+  port: 10818
+  server: 5.63.9.218
+  type: http
+  udp: true
+- name: 46.209.243.7:8108 (198ms)
+  port: 8108
+  server: 46.209.243.7
+  type: http
+  udp: true
+- name: 94.183.6.226:9090 (218ms)
   port: 9090
   server: 94.183.6.226
   type: http
   udp: true
-- name: 89.46.219.133:8080
-  port: 8080
-  server: 89.46.219.133
-  type: http
-  udp: true
-- name: 79.127.99.82:8080 (178ms)
-  port: 8080
-  server: 79.127.99.82
-  type: http
-  udp: true
-- name: 84.241.3.63:8080 (165ms)
-  port: 8080
-  server: 84.241.3.63
-  type: http
-  udp: true
-- name: 85.9.87.26:8080
-  port: 8080
-  server: 85.9.87.26
-  type: http
-  udp: true
-- name: 185.109.244.69:8080 (3273ms)
-  port: 8080
-  server: 185.109.244.69
-  type: http
-  udp: true
-- name: 81.12.28.35:3129
-  port: 3129
-  server: 81.12.28.35
-  type: http
-  udp: true
-- name: 5.200.72.62:3129
-  port: 3129
-  server: 5.200.72.62
-  type: http
-  udp: true
-- name: 178.252.171.226:8080
-  port: 8080
-  server: 178.252.171.226
-  type: http
-  udp: true
-- name: 195.181.40.34:8080 (170ms)
-  port: 8080
-  server: 195.181.40.34
-  type: http
-  udp: true
-- name: 78.39.253.48:8080
-  port: 8080
-  server: 78.39.253.48
-  type: http
-  udp: true
-- name: 80.191.46.62:1090
-  port: 1090
-  server: 80.191.46.62
+- name: 84.241.2.96:1080
+  port: 1080
+  server: 84.241.2.96
   type: socks5
   udp: true
-- name: 188.136.154.199:7060
-  port: 7060
-  server: 188.136.154.199
+- name: 78.38.67.210:3636
+  port: 3636
+  server: 78.38.67.210
   type: socks5
   udp: true
-- name: 185.118.153.11:8080
-  port: 8080
-  server: 185.118.153.11
+- name: 46.100.44.35:1086
+  port: 1086
+  server: 46.100.44.35
   type: socks5
   udp: true
 - name: 46.209.207.148:8080
@@ -99,39 +74,29 @@ proxies:
   server: 46.209.207.148
   type: socks5
   udp: true
-- name: 93.118.165.134:1080 (2232ms)
+- name: 5.200.77.186:1080 (1251ms)
+  port: 1080
+  server: 5.200.77.186
+  type: socks5
+  udp: true
+- name: 94.183.150.152:1080 (191ms)
+  port: 1080
+  server: 94.183.150.152
+  type: socks5
+  udp: true
+- name: 93.118.123.196:1080
+  port: 1080
+  server: 93.118.123.196
+  type: socks5
+  udp: true
+- name: 93.118.165.134:1080 (200ms)
   port: 1080
   server: 93.118.165.134
   type: socks5
   udp: true
-- name: 2.179.71.54:1080
-  port: 1080
-  server: 2.179.71.54
-  type: socks5
-  udp: true
-- name: 93.118.106.103:1080 (158ms)
-  port: 1080
-  server: 93.118.106.103
-  type: socks5
-  udp: true
-- name: 5.144.133.195:9050 (164ms)
-  port: 9050
-  server: 5.144.133.195
-  type: socks5
-  udp: true
-- name: 93.118.116.54:1080 (164ms)
-  port: 1080
-  server: 93.118.116.54
-  type: socks5
-  udp: true
-- name: 45.135.241.234:1081
+- name: 87.107.68.231:1081 (1195ms)
   port: 1081
-  server: 45.135.241.234
-  type: socks5
-  udp: true
-- name: 37.32.26.209:10808
-  port: 10808
-  server: 37.32.26.209
+  server: 87.107.68.231
   type: socks5
   udp: true
 - name: 80.210.50.126:9999
@@ -139,29 +104,80 @@ proxies:
   server: 80.210.50.126
   type: socks5
   udp: true
-- name: 84.241.25.131:10808
-  port: 10808
-  server: 84.241.25.131
-  type: socks5
-  udp: true
-- name: 37.32.43.137:1080
-  port: 1080
-  server: 37.32.43.137
-  type: socks5
-  udp: true
 - name: 195.146.33.226:10808
   port: 10808
   server: 195.146.33.226
   type: socks5
   udp: true
-- name: 195.158.230.124:10803
-  port: 10803
-  server: 195.158.230.124
+- name: 62.60.210.173:1080 (193ms)
+  port: 1080
+  server: 62.60.210.173
+  type: socks5
+  udp: true
+- name: 81.29.249.82:5071
+  port: 5071
+  server: 81.29.249.82
   type: socks5
   udp: true
 - alterId: 0
   cipher: auto
-  name: b2n.ir:443 (455ms)
+  name: 37.32.23.122:443
+  network: ws
+  port: 443
+  server: 37.32.23.122
+  tls: false
+  type: vmess
+  udp: true
+  uuid: d12bc882-43c7-415e-87c5-2a7fdc8371c0
+  ws-opts:
+    headers:
+      Host: ''
+    path: /websocket/
+- alterId: 0
+  cipher: auto
+  name: 185.143.234.120:80 (106ms)
+  network: ws
+  port: 80
+  server: 185.143.234.120
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  ws-opts:
+    headers:
+      Host: koochehpas.com
+    path: /graphql
+- alterId: 0
+  cipher: auto
+  name: 118ejob.ir:80 (571ms)
+  network: ws
+  port: 80
+  server: 118ejob.ir
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 47d0805b-6b81-49f1-9813-776032d2c076
+  ws-opts:
+    headers:
+      Host: at1-vmess.sshmax.xyz
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: 185.143.233.114:80 (111ms)
+  network: ws
+  port: 80
+  server: 185.143.233.114
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cf7f2d7c-d4f8-469a-bfd5-97484bb98d2c
+  ws-opts:
+    headers:
+      Host: 185.143.233.114
+    path: /
+- alterId: 0
+  cipher: auto
+  name: b2n.ir:443 (719ms)
   network: ws
   port: 443
   server: b2n.ir
@@ -187,6 +203,20 @@ proxies:
     headers:
       Host: ''
     path: /ws
+- alterId: 0
+  cipher: auto
+  name: 185.143.233.213:80 (113ms)
+  network: ws
+  port: 80
+  server: 185.143.233.213
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 2e7fefd8-0a92-4a5a-9769-7e90418deaa1
+  ws-opts:
+    headers:
+      Host: 77.zirogame-5.site
+    path: /ray
 proxy-groups:
 - name: MAIN
   proxies:
@@ -197,53 +227,52 @@ proxy-groups:
   type: select
 - name: IR-ALL
   proxies:
-  - 46.209.15.187:8080 (5299ms)
-  - 109.122.240.157:8118 (5288ms)
-  - 79.127.99.82:8080 (178ms)
-  - 84.241.3.63:8080 (165ms)
-  - 185.109.244.69:8080 (3273ms)
-  - 195.181.40.34:8080 (170ms)
-  - 93.118.165.134:1080 (2232ms)
-  - 93.118.106.103:1080 (158ms)
-  - 5.144.133.195:9050 (164ms)
-  - 93.118.116.54:1080 (164ms)
-  - b2n.ir:443 (455ms)
+  - 5.144.133.195:9050 (188ms)
+  - 46.209.243.7:8108 (198ms)
+  - 94.183.6.226:9090 (218ms)
+  - 5.200.77.186:1080 (1251ms)
+  - 94.183.150.152:1080 (191ms)
+  - 93.118.165.134:1080 (200ms)
+  - 87.107.68.231:1081 (1195ms)
+  - 62.60.210.173:1080 (193ms)
+  - 185.143.234.120:80 (106ms)
+  - 118ejob.ir:80 (571ms)
+  - 185.143.233.114:80 (111ms)
+  - b2n.ir:443 (719ms)
+  - 185.143.233.213:80 (113ms)
   type: select
 - name: IR-ALL-RAW
   proxies: &id001
-  - 94.183.150.152:1081
-  - 5.200.77.186:1081
-  - 46.209.15.187:8080 (5299ms)
-  - 109.122.240.157:8118 (5288ms)
-  - 94.183.6.226:9090
-  - 89.46.219.133:8080
-  - 79.127.99.82:8080 (178ms)
-  - 84.241.3.63:8080 (165ms)
-  - 85.9.87.26:8080
-  - 185.109.244.69:8080 (3273ms)
-  - 81.12.28.35:3129
-  - 5.200.72.62:3129
-  - 178.252.171.226:8080
-  - 195.181.40.34:8080 (170ms)
-  - 78.39.253.48:8080
-  - 80.191.46.62:1090
-  - 188.136.154.199:7060
-  - 185.118.153.11:8080
+  - 84.241.16.13:1081
+  - 80.210.34.184:1081
+  - 5.144.133.195:9050 (188ms)
+  - 5.160.126.125:3129
+  - 81.90.144.170:9000
+  - 79.127.30.251:8080
+  - 2.179.95.57:8080
+  - 5.63.9.218:10818
+  - 46.209.243.7:8108 (198ms)
+  - 94.183.6.226:9090 (218ms)
+  - 84.241.2.96:1080
+  - 78.38.67.210:3636
+  - 46.100.44.35:1086
   - 46.209.207.148:8080
-  - 93.118.165.134:1080 (2232ms)
-  - 2.179.71.54:1080
-  - 93.118.106.103:1080 (158ms)
-  - 5.144.133.195:9050 (164ms)
-  - 93.118.116.54:1080 (164ms)
-  - 45.135.241.234:1081
-  - 37.32.26.209:10808
+  - 5.200.77.186:1080 (1251ms)
+  - 94.183.150.152:1080 (191ms)
+  - 93.118.123.196:1080
+  - 93.118.165.134:1080 (200ms)
+  - 87.107.68.231:1081 (1195ms)
   - 80.210.50.126:9999
-  - 84.241.25.131:10808
-  - 37.32.43.137:1080
   - 195.146.33.226:10808
-  - 195.158.230.124:10803
-  - b2n.ir:443 (455ms)
+  - 62.60.210.173:1080 (193ms)
+  - 81.29.249.82:5071
+  - 37.32.23.122:443
+  - 185.143.234.120:80 (106ms)
+  - 118ejob.ir:80 (571ms)
+  - 185.143.233.114:80 (111ms)
+  - b2n.ir:443 (719ms)
   - 185.24.255.24:80
+  - 185.143.233.213:80 (113ms)
   type: select
 - interval: 600
   name: IR-AUTO
