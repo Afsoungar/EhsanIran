@@ -4,14 +4,44 @@ log-level: info
 mixed-port: 7890
 mode: Rule
 proxies:
+- name: 94.183.150.152:1081
+  port: 1081
+  server: 94.183.150.152
+  type: socks5
+  udp: true
+- name: 93.118.165.134:1081
+  port: 1081
+  server: 93.118.165.134
+  type: socks5
+  udp: true
+- name: 46.167.152.163:1081
+  port: 1081
+  server: 46.167.152.163
+  type: socks5
+  udp: true
+- name: 5.200.77.186:1081
+  port: 1081
+  server: 5.200.77.186
+  type: socks5
+  udp: true
+- name: 85.9.87.26:8080
+  port: 8080
+  server: 85.9.87.26
+  type: http
+  udp: true
 - name: 86.109.33.84:3129
   port: 3129
   server: 86.109.33.84
   type: http
   udp: true
-- name: 79.127.30.251:8080
+- name: 84.241.3.63:8080 (4291ms)
   port: 8080
-  server: 79.127.30.251
+  server: 84.241.3.63
+  type: http
+  udp: true
+- name: 81.12.89.73:4153
+  port: 4153
+  server: 81.12.89.73
   type: http
   udp: true
 - name: 78.38.67.211:3636
@@ -19,69 +49,54 @@ proxies:
   server: 78.38.67.211
   type: http
   udp: true
-- name: 86.104.84.62:8080
-  port: 8080
-  server: 86.104.84.62
+- name: 80.210.26.237:1081
+  port: 1081
+  server: 80.210.26.237
   type: http
+  udp: true
+- name: 93.118.148.135:1081
+  port: 1081
+  server: 93.118.148.135
+  type: http
+  udp: true
+- name: 46.209.207.151:8080
+  port: 8080
+  server: 46.209.207.151
+  type: socks5
   udp: true
 - name: 46.209.207.148:8080
   port: 8080
   server: 46.209.207.148
   type: socks5
   udp: true
-- name: 85.9.87.26:8080
-  port: 8080
-  server: 85.9.87.26
-  type: socks5
-  udp: true
-- name: 5.200.77.186:1080 (204ms)
+- name: 2.179.71.54:1080 (2305ms)
   port: 1080
-  server: 5.200.77.186
+  server: 2.179.71.54
   type: socks5
   udp: true
-- name: 80.210.50.139:1080 (3295ms)
+- name: 80.210.34.184:1080
   port: 1080
-  server: 80.210.50.139
+  server: 80.210.34.184
   type: socks5
   udp: true
-- name: 93.118.165.134:1080 (205ms)
+- name: 93.118.123.196:1080
   port: 1080
-  server: 93.118.165.134
+  server: 93.118.123.196
   type: socks5
   udp: true
-- name: 94.183.150.152:1080 (218ms)
-  port: 1080
-  server: 94.183.150.152
-  type: socks5
-  udp: true
-- name: 93.118.106.103:1080 (230ms)
+- name: 93.118.106.103:1080 (3320ms)
   port: 1080
   server: 93.118.106.103
   type: socks5
   udp: true
-- name: 45.94.213.189:1081
-  port: 1081
-  server: 45.94.213.189
-  type: socks5
-  udp: true
-- name: 5.144.133.195:9050 (195ms)
+- name: 5.144.133.195:9050 (197ms)
   port: 9050
   server: 5.144.133.195
   type: socks5
   udp: true
-- name: 85.185.48.55:1080
+- name: 188.136.133.212:1080
   port: 1080
-  server: 85.185.48.55
-  type: socks5
-  udp: true
-- name: 193.242.208.35:10808
-  port: 10808
-  server: 193.242.208.35
-  type: socks5
-  udp: true
-- name: 176.117.107.110:7777
-  port: 7777
-  server: 176.117.107.110
+  server: 188.136.133.212
   type: socks5
   udp: true
 - name: 37.202.228.29:1080
@@ -89,29 +104,14 @@ proxies:
   server: 37.202.228.29
   type: socks5
   udp: true
-- name: 45.135.241.234:1081
-  port: 1081
-  server: 45.135.241.234
+- name: 37.32.26.209:10808
+  port: 10808
+  server: 37.32.26.209
   type: socks5
   udp: true
-- name: 87.107.68.231:1081
-  port: 1081
-  server: 87.107.68.231
-  type: socks5
-  udp: true
-- name: 80.210.50.126:9999
-  port: 9999
-  server: 80.210.50.126
-  type: socks5
-  udp: true
-- name: 46.38.138.184:1080
+- name: 46.38.138.184:1080 (209ms)
   port: 1080
   server: 46.38.138.184
-  type: socks5
-  udp: true
-- name: 91.92.129.8:10808
-  port: 10808
-  server: 91.92.129.8
   type: socks5
   udp: true
 - name: 195.146.33.226:10808
@@ -119,9 +119,9 @@ proxies:
   server: 195.146.33.226
   type: socks5
   udp: true
-- name: 62.60.210.173:1080 (344ms)
-  port: 1080
-  server: 62.60.210.173
+- name: 81.29.249.82:5071
+  port: 5071
+  server: 81.29.249.82
   type: socks5
   udp: true
 - name: 195.158.230.124:10803
@@ -136,21 +136,31 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 118ejob.ir:80 (439ms)
+  name: 37.32.23.122:443
   network: ws
-  port: 80
-  server: 118ejob.ir
+  port: 443
+  server: 37.32.23.122
   tls: false
   type: vmess
   udp: true
-  uuid: 47d0805b-6b81-49f1-9813-776032d2c076
+  uuid: d12bc882-43c7-415e-87c5-2a7fdc8371c0
   ws-opts:
     headers:
-      Host: at1-vmess.sshmax.xyz
-    path: /vmess
+      Host: ''
+    path: /websocket/
 - alterId: 0
   cipher: auto
-  name: 185.143.233.114:80 (111ms)
+  name: ir.sanich.loc.cc:25833
+  network: http
+  port: 25833
+  server: ir.sanich.loc.cc
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
+- alterId: 0
+  cipher: auto
+  name: 185.143.233.114:80 (134ms)
   network: ws
   port: 80
   server: 185.143.233.114
@@ -164,7 +174,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 185.143.234.120:80 (102ms)
+  name: 185.143.234.120:80 (130ms)
   network: ws
   port: 80
   server: 185.143.234.120
@@ -178,7 +188,21 @@ proxies:
     path: /graphql
 - alterId: 0
   cipher: auto
-  name: b2n.ir:443 (430ms)
+  name: 185.24.255.24:80
+  network: ws
+  port: 80
+  server: 185.24.255.24
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 80abb903-24e0-4dbd-9c2f-a57e9a267555
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: b2n.ir:443 (435ms)
   network: ws
   port: 443
   server: b2n.ir
@@ -200,50 +224,49 @@ proxy-groups:
   type: select
 - name: IR-ALL
   proxies:
-  - 5.200.77.186:1080 (204ms)
-  - 80.210.50.139:1080 (3295ms)
-  - 93.118.165.134:1080 (205ms)
-  - 94.183.150.152:1080 (218ms)
-  - 93.118.106.103:1080 (230ms)
-  - 5.144.133.195:9050 (195ms)
-  - 62.60.210.173:1080 (344ms)
-  - 118ejob.ir:80 (439ms)
-  - 185.143.233.114:80 (111ms)
-  - 185.143.234.120:80 (102ms)
-  - b2n.ir:443 (430ms)
+  - 84.241.3.63:8080 (4291ms)
+  - 2.179.71.54:1080 (2305ms)
+  - 93.118.106.103:1080 (3320ms)
+  - 5.144.133.195:9050 (197ms)
+  - 46.38.138.184:1080 (209ms)
+  - 185.143.233.114:80 (134ms)
+  - 185.143.234.120:80 (130ms)
+  - b2n.ir:443 (435ms)
   type: select
 - name: IR-ALL-RAW
   proxies: &id001
-  - 86.109.33.84:3129
-  - 79.127.30.251:8080
-  - 78.38.67.211:3636
-  - 86.104.84.62:8080
-  - 46.209.207.148:8080
+  - 94.183.150.152:1081
+  - 93.118.165.134:1081
+  - 46.167.152.163:1081
+  - 5.200.77.186:1081
   - 85.9.87.26:8080
-  - 5.200.77.186:1080 (204ms)
-  - 80.210.50.139:1080 (3295ms)
-  - 93.118.165.134:1080 (205ms)
-  - 94.183.150.152:1080 (218ms)
-  - 93.118.106.103:1080 (230ms)
-  - 45.94.213.189:1081
-  - 5.144.133.195:9050 (195ms)
-  - 85.185.48.55:1080
-  - 193.242.208.35:10808
-  - 176.117.107.110:7777
+  - 86.109.33.84:3129
+  - 84.241.3.63:8080 (4291ms)
+  - 81.12.89.73:4153
+  - 78.38.67.211:3636
+  - 80.210.26.237:1081
+  - 93.118.148.135:1081
+  - 46.209.207.151:8080
+  - 46.209.207.148:8080
+  - 2.179.71.54:1080 (2305ms)
+  - 80.210.34.184:1080
+  - 93.118.123.196:1080
+  - 93.118.106.103:1080 (3320ms)
+  - 5.144.133.195:9050 (197ms)
+  - 188.136.133.212:1080
   - 37.202.228.29:1080
-  - 45.135.241.234:1081
-  - 87.107.68.231:1081
-  - 80.210.50.126:9999
-  - 46.38.138.184:1080
-  - 91.92.129.8:10808
+  - 37.32.26.209:10808
+  - 46.38.138.184:1080 (209ms)
   - 195.146.33.226:10808
-  - 62.60.210.173:1080 (344ms)
+  - 81.29.249.82:5071
   - 195.158.230.124:10803
   - 188.213.196.103:10808
-  - 118ejob.ir:80 (439ms)
-  - 185.143.233.114:80 (111ms)
-  - 185.143.234.120:80 (102ms)
-  - b2n.ir:443 (430ms)
+  - 37.32.23.122:443
+  - ir.sanich.loc.cc:25833
+  - 185.143.233.114:80 (134ms)
+  - 185.143.234.120:80 (130ms)
+  - 185.24.255.24:80
+  - b2n.ir:443 (435ms)
   type: select
 - interval: 600
   name: IR-AUTO
